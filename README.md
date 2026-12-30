@@ -19,4 +19,4 @@ An interactive Power BI executive dashboard designed to monitor monthly sales pe
 * **Excel / SQL** (Data preparation & extraction)
 
 ### Dashboard Preview
-*(Upload 2–3 screenshots of your dashboard here once ready!)*
+<img width="2688" height="1512" alt="A8D75D5E-EAB8-4C46-A721-9BF4556F90B3" src="https://github.com/user-attachments/assets/b2aae198-835a-4036-b55e-f7ed97796ced" />
