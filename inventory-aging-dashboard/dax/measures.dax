@@ -1,0 +1,73 @@
+// ============================================================
+// Inventory & Stock Aging Dashboard — DAX Measures
+// Table: inventory_snapshot
+// ============================================================
+
+Total Stock Value =
+SUM ( inventory_snapshot[stock_value_inr] )
+
+Total SKUs =
+DISTINCTCOUNT ( inventory_snapshot[sku] )
+
+Total Stock Qty =
+SUM ( inventory_snapshot[stock_qty] )
+
+// Stock that has not moved in more than 90 days
+Slow Moving Value =
+CALCULATE (
+    [Total Stock Value],
+    inventory_snapshot[days_since_movement] > 90
+)
+
+Slow Moving SKUs =
+CALCULATE (
+    [Total SKUs],
+    inventory_snapshot[days_since_movement] > 90
+)
+
+Slow Moving % =
+DIVIDE ( [Slow Moving Value], [Total Stock Value], 0 )
+
+// Healthy stock: moved within the last 30 days
+Healthy Stock Value =
+CALCULATE (
+    [Total Stock Value],
+    inventory_snapshot[days_since_movement] <= 30
+)
+
+Healthy Stock % =
+DIVIDE ( [Healthy Stock Value], [Total Stock Value], 0 )
+
+// Average months the current stock will last at current demand
+Avg Months of Cover =
+AVERAGEX (
+    inventory_snapshot,
+    DIVIDE ( inventory_snapshot[stock_qty], inventory_snapshot[avg_monthly_demand], 0 )
+)
+
+// SKUs with more than 6 months of cover (overstock risk)
+Overstock SKUs =
+COUNTROWS (
+    FILTER (
+        inventory_snapshot,
+        DIVIDE ( inventory_snapshot[stock_qty], inventory_snapshot[avg_monthly_demand], 0 ) > 6
+    )
+)
+
+// Value locked in overstocked SKUs
+Overstock Value =
+SUMX (
+    FILTER (
+        inventory_snapshot,
+        DIVIDE ( inventory_snapshot[stock_qty], inventory_snapshot[avg_monthly_demand], 0 ) > 6
+    ),
+    inventory_snapshot[stock_value_inr]
+)
+
+// Share of stock value for the current filter context (category / warehouse)
+Stock Value Share % =
+DIVIDE (
+    [Total Stock Value],
+    CALCULATE ( [Total Stock Value], ALL ( inventory_snapshot ) ),
+    0
+)

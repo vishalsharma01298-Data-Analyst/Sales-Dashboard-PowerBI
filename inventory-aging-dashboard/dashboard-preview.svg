@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#0f1b2d"/>
+  <text x="36" y="48" font-family="Segoe UI, Arial" font-size="26" font-weight="bold" fill="#ffffff">Inventory &amp; Stock Aging Dashboard</text>
+  <text x="36" y="74" font-family="Segoe UI, Arial" font-size="14" fill="#9fb3c8">Snapshot: 31 Dec 2025 · 80 SKUs · 4 Warehouses</text>
+  <g font-family="Segoe UI, Arial">
+    <rect x="36" y="96" width="205" height="92" rx="10" fill="#16283f"/>
+    <text x="54" y="126" font-size="13" fill="#9fb3c8">TOTAL STOCK VALUE</text>
+    <text x="54" y="162" font-size="26" font-weight="bold" fill="#ffffff">₹6.21 Cr</text>
+    <rect x="261" y="96" width="205" height="92" rx="10" fill="#16283f"/>
+    <text x="279" y="126" font-size="13" fill="#9fb3c8">SLOW-MOVING (90+ DAYS)</text>
+    <text x="279" y="162" font-size="26" font-weight="bold" fill="#ff7a59">₹1.19 Cr</text>
+    <rect x="486" y="96" width="205" height="92" rx="10" fill="#16283f"/>
+    <text x="504" y="126" font-size="13" fill="#9fb3c8">SLOW-MOVING %</text>
+    <text x="504" y="162" font-size="26" font-weight="bold" fill="#ffb454">19.2%</text>
+    <rect x="711" y="96" width="213" height="92" rx="10" fill="#16283f"/>
+    <text x="729" y="126" font-size="13" fill="#9fb3c8">HEALTHY STOCK</text>
+    <text x="729" y="162" font-size="26" font-weight="bold" fill="#3ddc97">58%</text>
+  </g>
+  <g font-family="Segoe UI, Arial" font-size="14">
+    <text x="36" y="232" fill="#ffffff" font-weight="bold">Stock Value by Aging Bucket</text>
+    <text x="36" y="266" fill="#9fb3c8">0–30 days</text><rect x="150" y="252" width="360" height="20" rx="4" fill="#3ddc97"/><text x="522" y="267" fill="#ffffff">₹3.60 Cr</text>
+    <text x="36" y="300" fill="#9fb3c8">31–60 days</text><rect x="150" y="286" width="107" height="20" rx="4" fill="#ffd166"/><text x="269" y="301" fill="#ffffff">₹1.07 Cr</text>
+    <text x="36" y="334" fill="#9fb3c8">61–90 days</text><rect x="150" y="320" width="35" height="20" rx="4" fill="#ffb454"/><text x="197" y="335" fill="#ffffff">₹0.35 Cr</text>
+    <text x="36" y="368" fill="#9fb3c8">90+ days</text><rect x="150" y="354" width="119" height="20" rx="4" fill="#ff7a59"/><text x="281" y="369" fill="#ffffff">₹1.19 Cr</text>
+    <text x="620" y="232" fill="#ffffff" font-weight="bold">Stock by Warehouse</text>
+    <text x="620" y="266" fill="#9fb3c8">Delhi</text><rect x="710" y="252" width="177" height="20" rx="4" fill="#4da3ff"/><text x="895" y="267" fill="#ffffff">1.77</text>
+    <text x="620" y="300" fill="#9fb3c8">Gurugram</text><rect x="710" y="286" width="158" height="20" rx="4" fill="#4da3ff"/><text x="876" y="301" fill="#ffffff">1.58</text>
+    <text x="620" y="334" fill="#9fb3c8">Noida</text><rect x="710" y="320" width="152" height="20" rx="4" fill="#4da3ff"/><text x="870" y="335" fill="#ffffff">1.52</text>
+    <text x="620" y="368" fill="#9fb3c8">Faridabad</text><rect x="710" y="354" width="134" height="20" rx="4" fill="#4da3ff"/><text x="852" y="369" fill="#ffffff">1.34</text>
+  </g>
+  <rect x="36" y="404" width="888" height="100" rx="10" fill="#16283f"/>
+  <g font-family="Segoe UI, Arial" font-size="14">
+    <text x="54" y="434" fill="#ffffff" font-weight="bold">Action List — Top Slow-Moving SKU</text>
+    <text x="54" y="462" fill="#ff7a59">SKU-041 · Body Parts · Noida · ₹39.78 lakh · no movement for 141 days</text>
+    <text x="54" y="488" fill="#9fb3c8">Clearing the top 5 slow SKUs releases about ₹83 lakh of locked stock value.</text>
+  </g>
+</svg>
